@@ -5,6 +5,8 @@ First of all you need to create ```[PluginPath]/Settings/generate_patch_notes_se
 ```generate_patch_notes_settings.json``` must be generated if you enable plugin and restart Unreal Engine editor
 
 # How to use
+* Open Patch Notes by clicking on button in your editor toolbar  
+![image](https://user-images.githubusercontent.com/40473939/162642127-b545d3e6-4266-49c8-b639-914d87f7d1c0.png)  
 * Create configuration  
 * Create category  
 ![image](https://user-images.githubusercontent.com/40473939/161756752-bb3b65b7-64c8-4b33-bcc8-4f05fbaf6a41.png)
